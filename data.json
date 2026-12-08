@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T23:53:27+03:00",
+ "updated": "2026-12-08T04:50:19+03:00",
  "season": "2026–27",
- "weekDone": 13,
+ "weekDone": 14,
  "_doc": {
   "table": "[takımId, O, G, B, M, A, Y, P] — sıralı, 1. sıra ilk",
   "results": "[hafta, tarih etiketi, evId, depId, ev golü, dep golü]",
@@ -226,6 +226,16 @@
    24
   ],
   [
+   "kas",
+   14,
+   6,
+   6,
+   2,
+   22,
+   16,
+   24
+  ],
+  [
    "koc",
    14,
    7,
@@ -234,16 +244,6 @@
    18,
    13,
    24
-  ],
-  [
-   "kas",
-   13,
-   6,
-   5,
-   2,
-   21,
-   15,
-   23
   ],
   [
    "riz",
@@ -257,13 +257,13 @@
   ],
   [
    "goz",
-   13,
+   14,
    5,
-   3,
+   4,
    5,
-   23,
-   20,
-   18
+   24,
+   21,
+   19
   ],
   [
    "cor",
@@ -3157,6 +3157,14 @@
   [
    14,
    "6 Ara",
+   "kas",
+   "goz",
+   1,
+   1
+  ],
+  [
+   14,
+   "6 Ara",
    "bjk",
    "sam",
    6,
@@ -3179,17 +3187,65 @@
    0
   ]
  ],
- "fixturesWeek": 14,
+ "fixturesWeek": 15,
  "fixtures": [
   [
-   "6 Aralık Pazar",
-   "2026-12-06",
-   "kas",
-   "goz"
+   "13 Aralık Pazar",
+   "2026-12-13",
+   "koc",
+   "gen"
+  ],
+  [
+   "13 Aralık Pazar",
+   "2026-12-13",
+   "goz",
+   "kon"
+  ],
+  [
+   "13 Aralık Pazar",
+   "2026-12-13",
+   "eyup",
+   "gs"
+  ],
+  [
+   "13 Aralık Pazar",
+   "2026-12-13",
+   "gaz",
+   "bjk"
+  ],
+  [
+   "13 Aralık Pazar",
+   "2026-12-13",
+   "fb",
+   "ts"
+  ],
+  [
+   "13 Aralık Pazar",
+   "2026-12-13",
+   "ala",
+   "sam"
+  ],
+  [
+   "13 Aralık Pazar",
+   "2026-12-13",
+   "erz",
+   "kas"
+  ],
+  [
+   "13 Aralık Pazar",
+   "2026-12-13",
+   "cor",
+   "amed"
+  ],
+  [
+   "13 Aralık Pazar",
+   "2026-12-13",
+   "riz",
+   "ibfk"
   ]
  ],
- "featured": null,
- "featuredLabel": null,
+ "featured": 4,
+ "featuredLabel": "Haftanın derbisi",
  "scorers": [
   [
    "Dušan Vlahović",
@@ -3216,15 +3272,15 @@
    9
   ],
   [
-   "Adrian Benedyczak",
-   "kas",
+   "Mason Greenwood",
+   "fb",
    13,
    9
   ],
   [
-   "Mason Greenwood",
-   "fb",
-   13,
+   "Adrian Benedyczak",
+   "kas",
+   14,
    9
   ],
   [
@@ -3234,14 +3290,14 @@
    9
   ],
   [
-   "Juan",
-   "goz",
-   13,
+   "Jesús Ramírez",
+   "cor",
+   14,
    7
   ],
   [
-   "Jesús Ramírez",
-   "cor",
+   "Juan",
+   "goz",
    14,
    7
   ],
