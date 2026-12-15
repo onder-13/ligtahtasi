@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T01:10:07+03:00",
+ "updated": "2026-12-15T10:54:30+03:00",
  "season": "2026–27",
- "weekDone": 14,
+ "weekDone": 15,
  "_doc": {
   "table": "[takımId, O, G, B, M, A, Y, P] — sıralı, 1. sıra ilk",
   "results": "[hafta, tarih etiketi, evId, depId, ev golü, dep golü]",
@@ -186,6 +186,16 @@
    34
   ],
   [
+   "bjk",
+   15,
+   10,
+   2,
+   3,
+   37,
+   18,
+   32
+  ],
+  [
    "amed",
    15,
    9,
@@ -194,16 +204,6 @@
    35,
    19,
    30
-  ],
-  [
-   "bjk",
-   14,
-   9,
-   2,
-   3,
-   34,
-   17,
-   29
   ],
   [
    "fb",
@@ -327,12 +327,12 @@
   ],
   [
    "gaz",
-   14,
+   15,
    2,
    2,
-   10,
-   10,
-   24,
+   11,
+   11,
+   27,
    8
   ],
   [
@@ -3213,6 +3213,14 @@
   [
    15,
    "13 Ara",
+   "gaz",
+   "bjk",
+   1,
+   3
+  ],
+  [
+   15,
+   "13 Ara",
    "ala",
    "sam",
    1,
@@ -3251,29 +3259,77 @@
    1
   ]
  ],
- "fixturesWeek": 15,
+ "fixturesWeek": 16,
  "fixtures": [
   [
-   "13 Aralık Pazar",
-   "2026-12-13",
-   "gaz",
-   "bjk"
+   "20 Aralık Pazar",
+   "2026-12-20",
+   "sam",
+   "gaz"
+  ],
+  [
+   "20 Aralık Pazar",
+   "2026-12-20",
+   "gen",
+   "cor"
+  ],
+  [
+   "20 Aralık Pazar",
+   "2026-12-20",
+   "ibfk",
+   "erz"
+  ],
+  [
+   "20 Aralık Pazar",
+   "2026-12-20",
+   "bjk",
+   "riz"
+  ],
+  [
+   "20 Aralık Pazar",
+   "2026-12-20",
+   "amed",
+   "goz"
+  ],
+  [
+   "20 Aralık Pazar",
+   "2026-12-20",
+   "kas",
+   "fb"
+  ],
+  [
+   "20 Aralık Pazar",
+   "2026-12-20",
+   "kon",
+   "eyup"
+  ],
+  [
+   "20 Aralık Pazar",
+   "2026-12-20",
+   "gs",
+   "ala"
+  ],
+  [
+   "20 Aralık Pazar",
+   "2026-12-20",
+   "ts",
+   "koc"
   ]
  ],
  "featured": null,
  "featuredLabel": null,
  "scorers": [
   [
+   "Dušan Vlahović",
+   "bjk",
+   13,
+   14
+  ],
+  [
    "Gift Orban",
    "amed",
    15,
    14
-  ],
-  [
-   "Dušan Vlahović",
-   "bjk",
-   12,
-   13
   ],
   [
    "Muhammed Salah",
@@ -3343,7 +3399,7 @@
   ],
   [
    "En uzun mağlubiyet serisi",
-   "Eyüpspor · 10 maç"
+   "Gaziantep FK, Eyüpspor · 10 maç"
   ]
  ],
  "notes": {},
